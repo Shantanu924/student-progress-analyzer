@@ -1,0 +1,100 @@
+Student	module	section	task	task completion date	Time_Format(Seconds )
+Student 1	Python Essentials	Basic Python	Python Data Types: From Integers to Sets	19-10-2025 18:42:26	0 secs
+Student 1	Python Essentials	Basic Python	Python Control Structures: Decisions and Loops	21-10-2025 12:59:43	1 day 18 hours 17 mins 17 secs
+Student 1	Python Essentials	Basic Python	Python Functions and Exceptions: Robust Code	21-10-2025 12:59:48	5 secs
+Student 1	Python Essentials	Project Shopping Cart	Building the Store’s Inventory	21-10-2025 12:59:56	8 secs
+Student 1	Python Essentials	Project Shopping Cart	Simulating the Shopping Process	21-10-2025 13:00:07	11 secs
+Student 1	Python Essentials	Project Shopping Cart	Modeling Objects with Classes	21-10-2025 13:00:09	2 secs
+Student 1	Python Essentials	Project Shopping Cart	Implementing the Checkout Process	21-10-2025 13:00:16	7 secs
+Student 1	Python Essentials	Project Shopping Cart	Managing Customer	21-10-2025 13:00:20	4 secs
+Student 1	Python Essentials	Project Shopping Cart	Polishing the Shopping Cart System	21-10-2025 13:00:25	5 secs
+Student 2	Python Essentials	Basic Python	Python Data Types: From Integers to Sets	18-10-2025 09:53:55	0 secs
+Student 2	Python Essentials	Basic Python	Python Control Structures: Decisions and Loops	19-10-2025 15:32:07	1 day 5 hours 38 mins 12 secs
+Student 2	Python Essentials	Basic Python	Python Functions and Exceptions: Robust Code	19-10-2025 16:11:32	39 mins 25 secs
+Student 2	Python Essentials	Project Shopping Cart	Building the Store’s Inventory	19-10-2025 16:11:33	1 sec
+Student 2	Python Essentials	Project Shopping Cart	Modeling Objects with Classes	20-10-2025 20:59:19	1 day 4 hours 47 mins 46 secs
+Student 2	Python Essentials	Project Shopping Cart	Simulating the Shopping Process	20-10-2025 21:03:31	4 mins 12 secs
+Student 2	Python Essentials	Project Shopping Cart	Implementing the Checkout Process	20-10-2025 21:07:42	4 mins 11 secs
+Student 2	Python Essentials	Project Shopping Cart	Managing Customer	20-10-2025 21:11:35	3 mins 53 secs
+Student 2	Python Essentials	Project Shopping Cart	Polishing the Shopping Cart System	20-10-2025 21:17:16	5 mins 41 secs
+Student 3	Python Essentials	Basic Python	Python Data Types: From Integers to Sets	13-10-2025 17:21:57	0 secs
+Student 3	Python Essentials	Basic Python	Python Control Structures: Decisions and Loops	17-10-2025 20:59:07	4 days 3 hours 37 mins 10 secs
+Student 3	Python Essentials	Basic Python	Python Functions and Exceptions: Robust Code	17-10-2025 21:03:49	4 mins 42 secs
+Student 3	Python Essentials	Project Shopping Cart	Building the Store’s Inventory	18-10-2025 15:08:38	18 hours 4 mins 49 secs
+Student 3	Python Essentials	Project Shopping Cart	Modeling Objects with Classes	18-10-2025 17:03:14	1 hour 54 mins 36 secs
+Student 3	Python Essentials	Project Shopping Cart	Simulating the Shopping Process	19-10-2025 15:26:59	22 hours 23 mins 45 secs
+Student 3	Python Essentials	Project Shopping Cart	Implementing the Checkout Process	19-10-2025 15:55:02	28 mins 3 secs
+Student 3	Python Essentials	Project Shopping Cart	Managing Customer	19-10-2025 16:06:37	11 mins 35 secs
+Student 3	Python Essentials	Project Shopping Cart	Polishing the Shopping Cart System	19-10-2025 16:29:41	23 mins 4 secs
+Student 4	Python Essentials	Basic Python	Python Data Types: From Integers to Sets	14-10-2025 20:49:59	0 secs
+Student 4	Python Essentials	Basic Python	Python Control Structures: Decisions and Loops	14-10-2025 20:50:07	8 secs
+Student 4	Python Essentials	Basic Python	Python Functions and Exceptions: Robust Code	20-10-2025 14:21:13	5 days 17 hours 31 mins 6 secs
+Student 4	Python Essentials	Project Shopping Cart	Building the Store’s Inventory	20-10-2025 14:22:10	57 secs
+Student 4	Python Essentials	Project Shopping Cart	Modeling Objects with Classes	20-10-2025 14:22:22	12 secs
+Student 4	Python Essentials	Project Shopping Cart	Simulating the Shopping Process	20-10-2025 14:22:30	8 secs
+Student 4	Python Essentials	Project Shopping Cart	Implementing the Checkout Process	20-10-2025 14:33:52	11 mins 22 secs
+Student 4	Python Essentials	Project Shopping Cart	Managing Customer	20-10-2025 14:36:30	2 mins 38 secs
+Student 5	Python Essentials	Basic Python	Python Data Types: From Integers to Sets	05-10-2025 12:58:21	0 secs
+Student 5	Python Essentials	Basic Python	Python Control Structures: Decisions and Loops	06-10-2025 20:04:21	1 day 7 hours 6 mins
+Student 5	Python Essentials	Basic Python	Python Functions and Exceptions: Robust Code	10-10-2025 14:57:13	3 days 18 hours 52 mins 52 secs
+Student 5	Python Essentials	Project Shopping Cart	Building the Store’s Inventory	12-10-2025 21:46:09	2 days 6 hours 48 mins 56 secs
+Student 5	Python Essentials	Project Shopping Cart	Modeling Objects with Classes	12-10-2025 22:32:42	46 mins 33 secs
+Student 5	Python Essentials	Project Shopping Cart	Simulating the Shopping Process	19-10-2025 09:05:15	6 days 10 hours 32 mins 33 secs
+Student 5	Python Essentials	Project Shopping Cart	Implementing the Checkout Process	19-10-2025 13:26:59	4 hours 21 mins 44 secs
+Student 5	Python Essentials	Project Shopping Cart	Managing Customer	20-10-2025 14:38:28	1 day 1 hour 11 mins 29 secs
+Student 5	Python Essentials	Project Shopping Cart	Polishing the Shopping Cart System	22-10-2025 13:21:31	1 day 22 hours 43 mins 3 secs
+Student 6	Python Essentials	Basic Python	Python Data Types: From Integers to Sets	13-10-2025 18:46:52	0 secs
+Student 6	Python Essentials	Basic Python	Python Control Structures: Decisions and Loops	13-10-2025 18:47:29	37 secs
+Student 6	Python Essentials	Basic Python	Python Functions and Exceptions: Robust Code	13-10-2025 18:47:42	13 secs
+Student 6	Python Essentials	Project Shopping Cart	Building the Store’s Inventory	13-10-2025 18:48:07	25 secs
+Student 6	Python Essentials	Project Shopping Cart	Modeling Objects with Classes	13-10-2025 18:48:21	14 secs
+Student 6	Python Essentials	Project Shopping Cart	Simulating the Shopping Process	13-10-2025 18:48:28	7 secs
+Student 6	Python Essentials	Project Shopping Cart	Implementing the Checkout Process	13-10-2025 18:48:35	7 secs
+Student 6	Python Essentials	Project Shopping Cart	Managing Customer	13-10-2025 18:48:41	6 secs
+Student 6	Python Essentials	Project Shopping Cart	Polishing the Shopping Cart System	13-10-2025 18:48:47	6 secs
+Student 7	Python Essentials	Basic Python	Python Data Types: From Integers to Sets	19-10-2025 22:31:06	0 secs
+Student 7	Python Essentials	Basic Python	Python Control Structures: Decisions and Loops	19-10-2025 22:38:57	7 mins 51 secs
+Student 7	Python Essentials	Basic Python	Python Functions and Exceptions: Robust Code	19-10-2025 22:49:37	10 mins 40 secs
+Student 7	Python Essentials	Project Shopping Cart	Building the Store’s Inventory	20-10-2025 18:38:27	19 hours 48 mins 50 secs
+Student 7	Python Essentials	Project Shopping Cart	Modeling Objects with Classes	20-10-2025 18:39:32	1 min 5 secs
+Student 7	Python Essentials	Project Shopping Cart	Simulating the Shopping Process	20-10-2025 18:40:26	54 secs
+Student 7	Python Essentials	Project Shopping Cart	Implementing the Checkout Process	20-10-2025 18:41:01	35 secs
+Student 7	Python Essentials	Project Shopping Cart	Managing Customer	20-10-2025 18:50:54	9 mins 53 secs
+Student 7	Python Essentials	Project Shopping Cart	Polishing the Shopping Cart System	20-10-2025 18:58:48	7 mins 54 secs
+Student 8	Python Essentials	Basic Python	Python Data Types: From Integers to Sets	04-10-2025 17:24:38	0 secs
+Student 8	Python Essentials	Basic Python	Python Control Structures: Decisions and Loops	21-10-2025 07:51:43	16 days 14 hours 27 mins 5 secs
+Student 8	Python Essentials	Basic Python	Python Functions and Exceptions: Robust Code	21-10-2025 07:53:13	1 min 30 secs
+Student 8	Python Essentials	Project Shopping Cart	Building the Store’s Inventory	21-10-2025 07:53:29	16 secs
+Student 8	Python Essentials	Project Shopping Cart	Modeling Objects with Classes	21-10-2025 07:53:42	13 secs
+Student 8	Python Essentials	Project Shopping Cart	Simulating the Shopping Process	21-10-2025 07:53:52	10 secs
+Student 8	Python Essentials	Project Shopping Cart	Implementing the Checkout Process	21-10-2025 07:53:57	5 secs
+Student 8	Python Essentials	Project Shopping Cart	Managing Customer	21-10-2025 07:54:04	7 secs
+Student 8	Python Essentials	Project Shopping Cart	Polishing the Shopping Cart System	21-10-2025 07:54:16	12 secs
+Student 9	Python Essentials	Basic Python	Python Data Types: From Integers to Sets	05-10-2025 16:24:08	0 secs
+Student 9	Python Essentials	Basic Python	Python Control Structures: Decisions and Loops	19-10-2025 16:00:10	13 days 23 hours 36 mins 2 secs
+Student 9	Python Essentials	Basic Python	Python Functions and Exceptions: Robust Code	19-10-2025 16:59:54	59 mins 44 secs
+Student 9	Python Essentials	Project Shopping Cart	Building the Store’s Inventory	23-10-2025 23:18:47	4 days 6 hours 18 mins 53 secs
+Student 9	Python Essentials	Project Shopping Cart	Modeling Objects with Classes	23-10-2025 23:18:51	4 secs
+Student 9	Python Essentials	Project Shopping Cart	Simulating the Shopping Process	23-10-2025 23:18:54	3 secs
+Student 9	Python Essentials	Project Shopping Cart	Implementing the Checkout Process	23-10-2025 23:18:56	2 secs
+Student 9	Python Essentials	Project Shopping Cart	Managing Customer	23-10-2025 23:18:58	2 secs
+Student 9	Python Essentials	Project Shopping Cart	Polishing the Shopping Cart System	23-10-2025 23:19:02	4 secs
+Student 10	Python Essentials	Project Shopping Cart	Building the Store’s Inventory	31-08-2025 20:10:50	0 secs
+Student 11	Python Essentials	Basic Python	Python Data Types: From Integers to Sets	20-10-2025 01:13:29	0 secs
+Student 11	Python Essentials	Basic Python	Python Control Structures: Decisions and Loops	20-10-2025 18:53:17	17 hours 39 mins 48 secs
+Student 11	Python Essentials	Basic Python	Python Functions and Exceptions: Robust Code	20-10-2025 23:38:14	4 hours 44 mins 57 secs
+Student 11	Python Essentials	Project Shopping Cart	Building the Store’s Inventory	20-10-2025 23:39:46	1 min 32 secs
+Student 11	Python Essentials	Project Shopping Cart	Modeling Objects with Classes	20-10-2025 23:44:07	4 mins 21 secs
+Student 11	Python Essentials	Project Shopping Cart	Simulating the Shopping Process	20-10-2025 23:44:45	38 secs
+Student 11	Python Essentials	Project Shopping Cart	Implementing the Checkout Process	20-10-2025 23:45:51	1 min 6 secs
+Student 11	Python Essentials	Project Shopping Cart	Managing Customer	20-10-2025 23:46:15	24 secs
+Student 11	Python Essentials	Project Shopping Cart	Polishing the Shopping Cart System	20-10-2025 23:47:28	1 min 13 secs
+Student 12	Python Essentials	Basic Python	Python Data Types: From Integers to Sets	10-10-2025 20:34:26	0 secs
+Student 12	Python Essentials	Basic Python	Python Control Structures: Decisions and Loops	10-10-2025 20:46:12	11 mins 46 secs
+Student 12	Python Essentials	Basic Python	Python Functions and Exceptions: Robust Code	13-10-2025 00:23:21	2 days 3 hours 37 mins 9 secs
+Student 12	Python Essentials	Project Shopping Cart	Building the Store’s Inventory	13-10-2025 10:23:19	9 hours 59 mins 58 secs
+Student 12	Python Essentials	Project Shopping Cart	Modeling Objects with Classes	14-10-2025 09:35:00	23 hours 11 mins 41 secs
+Student 12	Python Essentials	Project Shopping Cart	Simulating the Shopping Process	14-10-2025 09:54:20	19 mins 20 secs
+Student 12	Python Essentials	Project Shopping Cart	Implementing the Checkout Process	14-10-2025 10:00:30	6 mins 10 secs
+Student 12	Python Essentials	Project Shopping Cart	Managing Customer	14-10-2025 10:07:51	7 mins 21 secs
+Student 13	Python Essentials	Basic Python	Python Data Types: From Integers to Sets	09-10-2025 19:54:24	0 secs
